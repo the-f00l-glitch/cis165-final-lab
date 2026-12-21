@@ -1,0 +1,6 @@
+# AI Reflection
+
+- **Tools:** I used Gemini to help outline the initial structure of `sort_students.cpp`, organize the `README.md` test table, and draft the formatting for this repository. I reviewed the code, compiled it myself using `g++ -std=c++17 -Wall -Wextra`, and handled the GitHub setup and submission steps.
+- **One decision:** I kept parallel arrays (`names`, `ids`, `gpas`) with a manual insertion sort instead of switching to `std::sort` or structs. That matched the CIS 165 requirements directly and made it easier to trace how every student's ID and GPA shift alongside their name when the array is reordered.
+- **Specific check:** I verified the assigned five-record dataset against the expected alphabetical order (`Alex 1023 3.8`, `Brian 1033 3.6`, `John 1001 3.9`, `Maria 1044 3.2`, `Zoe 1066 2.7`) and checked that the average GPA formula `(3.8 + 3.6 + 3.9 + 3.2 + 2.7) / 5` matched `3.44`. I also checked the missing-file case to confirm the program prints an error message instead of claiming a successful sort.
+- **Learning:** I can now combine `fstream` file-open checks, parallel-array insertion sort, and `iomanip`/`setw` column formatting in a standalone C++17 program. I still need more practice handling malformed input lines and tracing multi-pass sorting logic by hand without relying on test runs.
